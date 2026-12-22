@@ -1,0 +1,10 @@
+# Generated reports contain real usage data: never commit
+*.html
+
+# Secrets
+.env
+.env.*
+
+# OS / tooling
+__pycache__/
+.DS_Store
